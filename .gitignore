@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Personal swing uploads + analyses (not committed — add your own)
+backend/uploads/
+backend/analyses/
+backend/library.json
+
+# Pro comparison videos (copyrighted broadcast clips — see README)
+backend/pros/*.mp4
+backend/pros/*.mov
+backend/pros/*.avi
+
+# Test/raw swings used during development
+backend/test_swing.mp4
+backend/raw_swing.mov
+
+# Debug artifacts (generated at runtime)
+backend/debug/
+
+# Node
+node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# Env
+.env

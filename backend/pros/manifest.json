@@ -1,0 +1,74 @@
+[
+  {
+    "file": "scottie-dtl.mp4",
+    "player": "Scottie Scheffler",
+    "angle": "dtl",
+    "source": "https://www.youtube.com/watch?v=ooEa78cDebQ",
+    "clip": [12.0, 23.8],
+    "notes": "Driver, range session. Slow Motion x4 replay segment. Source title: SCOTTIE SCHEFFLER GOLF SWING - SLOW MOTION."
+  },
+  {
+    "file": "scottie-fo.mp4",
+    "player": "Scottie Scheffler",
+    "angle": "face-on",
+    "source": "https://www.youtube.com/watch?v=l49vhmdufhc",
+    "clip": [10.0, 51.5],
+    "notes": "Iron, super slow motion, tournament tee. Small channel badge top-left; subscribe bell appears briefly near the end. Source title: Scottie Scheffler Golf Swing in Super Slow Motion, face on, iron."
+  },
+  {
+    "file": "rory-dtl.mp4",
+    "player": "Rory McIlroy",
+    "angle": "dtl",
+    "source": "https://www.youtube.com/watch?v=_tD7p6Th8iQ",
+    "clip": [71.0, 129.0],
+    "notes": "Driver, tournament tee (Torrey Pines-style setting), very slow continuous replay. Narrow vertical frame (202x360). Source title: RORY MCILROY - DRIVER SWING DTL - SLOW MOTION."
+  },
+  {
+    "file": "rory-fo.mp4",
+    "player": "Rory McIlroy",
+    "angle": "face-on",
+    "source": "https://www.youtube.com/watch?v=00Ly419V20c",
+    "clip": [251.5, 276.8],
+    "notes": "Iron from fairway, front-on camera, slow motion. Vertical content pillarboxed in landscape frame. Source title: RORY MCILROY Golf Swing 2022 - IRON & DRIVER - DTL & Face on - SLOW MOTION HD."
+  },
+  {
+    "file": "rahm-dtl.mp4",
+    "player": "Jon Rahm",
+    "angle": "dtl",
+    "source": "https://www.youtube.com/watch?v=yL0T18Hpjuc",
+    "clip": [30.2, 94.0],
+    "notes": "Iron, range session, Slow Motion x10 replay segment. Source title: JON RAHM GOLF SWING - SLOW MOTION."
+  },
+  {
+    "file": "rahm-fo.mp4",
+    "player": "Jon Rahm",
+    "angle": "face-on",
+    "source": "https://www.youtube.com/watch?v=S0SvQxu-6t0",
+    "clip": [0.0, 50.1],
+    "notes": "Driver, BMW PGA Championship (Wentworth), hole 12 tee, super slow motion. Source title: Jon Rahm Driver Swing in Super Slow Motion (face on)."
+  },
+  {
+    "file": "xander-fo.mp4",
+    "player": "Xander Schauffele",
+    "angle": "face-on",
+    "source": "https://www.youtube.com/watch?v=oO8Mn9NRTEQ",
+    "clip": [0.0, 26.62],
+    "notes": "Driver, tournament tee (Japan event), slow motion. CAVEAT: persistent coaching annotations (title banner, caption text, occasional red alignment lines) baked into source; only available Xander footage. Source title: The MOST BEAUTIFUL Xander Schauffele Driver Swing Slow Motion (Face On)."
+  },
+  {
+    "file": "jt-dtl.mp4",
+    "player": "Justin Thomas",
+    "angle": "dtl",
+    "source": "https://www.youtube.com/watch?v=zUDUcSgLn-Q",
+    "clip": [16.0, 67.0],
+    "notes": "Iron, range session, very slow continuous replay. Vertical content pillarboxed in landscape frame. Backup source (primary _8Awje7avjc is private). Source title: JUSTIN THOMAS GOLF SWINGS 2022 - IRON + DRIVER - DTL & FACE ON - SLOW MOTION."
+  },
+  {
+    "file": "jt-fo.mp4",
+    "player": "Justin Thomas",
+    "angle": "face-on",
+    "source": "https://www.youtube.com/watch?v=Shk6obgJMsE",
+    "clip": [62.5, 91.0],
+    "notes": "Driver, tournament tee (QBE Shootout setting), 120fps slow-motion replay. Source title: JUSTIN THOMAS 120fps SLOW MOTION FACE ON DRIVER GOLF SWING."
+  }
+]

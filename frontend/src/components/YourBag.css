@@ -1,0 +1,89 @@
+/* ============================================================
+   YOUR BAG — picker form, scoped to YourBag.jsx only.
+   The grouped club display (.bag__*) is owned by App.css.
+   Card is a narrow grid column (~280-380px): everything stacks
+   vertically and is hard-capped at 100% width so nothing can
+   overflow the card.
+   ============================================================ */
+
+.bagpicker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-top: 0.9rem;
+  min-width: 0;
+}
+
+.bagpicker__label {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.35rem;
+}
+
+.bagpicker__label:first-child {
+  margin-top: 0;
+}
+
+.bagpicker__select,
+.bagpicker__input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--ink);
+  padding: 0.45rem 0.6rem;
+  font-size: 0.8rem;
+  outline: none;
+}
+
+/* Truncate long model names gracefully instead of widening the card */
+.bagpicker__select {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 1.5rem;
+}
+
+.bagpicker__select:focus,
+.bagpicker__input:focus {
+  border-color: var(--green-deep);
+}
+
+.bagpicker__select:disabled {
+  background: var(--card);
+  color: var(--muted);
+  cursor: default;
+}
+
+.bagpicker__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.bagpicker__actions .btn-line:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.bagpicker__toggle {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.bagpicker__toggle:hover {
+  color: var(--green-deep);
+}
